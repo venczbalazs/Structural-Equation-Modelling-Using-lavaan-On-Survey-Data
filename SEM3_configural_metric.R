@@ -134,7 +134,8 @@ modindices(
 )
 
 # Run the original scaled likelihood-ratio comparison.
-# The Satorra & Bentler chi-square test allows you to measure if one model's goodness of fit compared to S is significantly different to another
+# The Satorra & Bentler chi-square test allows you to measure if one model's goodness of fit is significantly different from another one
+# in this case fit_mg_measurement is significantly worse then fit_sem_mg_configural
 lavTestLRT(
   fit_sem_mg_configural,
   fit_mg_measurement,
