@@ -77,6 +77,8 @@ summary(
 
 # Inspect modification indices as a diagnostic.
 # The source notes identify fit_sem_mg_configural as the intended fit object.
+# A modification index estimates how much the model’s chi-square statistic would decrease 
+#if a currently fixed or constrained parameter were freely estimated, helping identify potential improvements in model fit.
 modindices(
   fit_mg_configural,
   sort = TRUE,
